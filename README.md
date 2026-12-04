@@ -1,2 +1,22 @@
-# devtool-ts-sql-query-advisor
-Zero-dependency Node.js (ESM) CLI &amp; library for modern software engineers: **SQL Anti-Pattern Linter &amp; Index Recommender**.
+# devtool-ts-sql-query-advisor — SQL Anti-Pattern Linter & Index Recommender
+
+> Zero-dependency Node.js (ESM) CLI & library for modern software engineers: **SQL Anti-Pattern Linter & Index Recommender**.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Node.js 18+](https://img.shields.io/badge/Node.js-18%2B-339933.svg)](https://nodejs.org/)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-success.svg)](#)
+
+## Overview | نظرة عامة
+- **EN:** Fast, zero-dependency CLI & ESM module providing **SQL Anti-Pattern Linter & Index Recommender** for CI/CD pipelines and local development.
+- **AR:** محلل استعلامات SQL ومقترح الفهارس الذكي — أداة سطر أوامر ومكتبة فائقة السرعة للمبرمجين بدون أي حزم خارجية.
+
+## Quick Usage | الاستخدام السريع
+```bash
+git clone https://github.com/ElNeMeR70/devtool-ts-sql-query-advisor.git
+cd devtool-ts-sql-query-advisor
+node index.mjs '{"id": 1, "status": "ready"}'
+npm test
+```
+
+## Author
+**Eng. Mahmoud Bek ElNemer** (`@ElNeMeR70`) — [Mega Hub Documentation](https://elnemer-ai.com/megahub/tool.php?name=devtool-ts-sql-query-advisor)
